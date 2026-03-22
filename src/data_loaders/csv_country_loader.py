@@ -4,7 +4,7 @@ import csv
 from utils.utils import country_to_alpha_2
 
 
-class CsvCountryLoader():
+class CsvCountryLoader:
     def load(self, *, path: Path) -> CountryData:
         filename = path.stem
         alpha_2 = country_to_alpha_2(country_name=filename)

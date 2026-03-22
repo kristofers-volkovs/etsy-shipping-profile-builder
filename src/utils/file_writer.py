@@ -1,4 +1,4 @@
-from typing import Protocol, Generic, TypeVar
+from typing import Protocol, TypeVar
 from pathlib import Path
 import pandas as pd
 

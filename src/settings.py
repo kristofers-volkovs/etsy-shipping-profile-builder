@@ -3,8 +3,8 @@ from pydantic import computed_field
 
 
 class Settings(BaseSettings):
-    PUBLIC_KEY: str
-    PRIVATE_KEY: str
+    SWOTZY_PUBLIC_KEY: str
+    SWOTZY_PRIVATE_KEY: str
 
     SENDER_ADDRESS: str
     SENDER_ZIP: str
@@ -17,6 +17,9 @@ class Settings(BaseSettings):
     PACKAGE_WIDTH: int = 16
     PACKAGE_HEIGHT: int = 7
     PACKAGE_WEIGHT: float = 0.2
+
+    PACKAGE_WEIGHT_INCREMENT: float = 0.2
+    PACKAGE_WEIGHT_MAX: float = 2
 
     CUSTOMS_ITEM_TITLE: str = "Example product"
     CUSTOMS_ITEM_QUANTITY: int = 1

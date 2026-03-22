@@ -19,7 +19,7 @@ def main():
     client = SwotzyClient(
         base_url="https://api.swotzy.com/public",
         auth=httpx.BasicAuth(
-            username=settings.PUBLIC_KEY, password=settings.PRIVATE_KEY
+            username=settings.SWOTZY_PUBLIC_KEY, password=settings.SWOTZY_PRIVATE_KEY
         ),
     )
 
@@ -49,6 +49,15 @@ def main():
         package=package,
         sender=sender,
     )
+
+    # import httpx
+
+    # url = "https://api.etsy.com/v3/application/openapi-ping"
+    # headers = {"x-api-key": settings.ETSY_API_KEY}
+
+    # res = httpx.get(url, headers=headers)
+
+    # print(res)
 
     print("=== end ===")
 

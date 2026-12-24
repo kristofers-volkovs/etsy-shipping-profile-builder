@@ -11,3 +11,4 @@ wheels/
 
 .env
 data/country_rates
+/agent_docs
